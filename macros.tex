@@ -1,9 +1,13 @@
 %macros I use frequently in Obsidian
+
+%left-right symbol pairings
 \newcommand{\paren}[1]{\left({#1}\right)}
 \newcommand{\sqparen}[1]{\left[{#1}\right]}
 \newcommand{\vparen}[1]{\left|{#1}\right|}
 \newcommand{\vector}[1]{\left\langle{#1}\right\rangle}
 \newcommand{\intbar}[1]{\left.{#1}\right|} %bounds on evaluated definite integrals
+
+%misc
 \newcommand{\inv}[1]{{1\over#1}} %useful when calculating equiv resistance for example
 
 %alignment macros
@@ -16,3 +20,8 @@
 %text labelling
 \newcommand{\sublabel}[2]{\underset{\text{#1}}{\underbrace{#2}}}
 \newcommand{\suplabel}[2]{\overset{\text{#1}}{\overbrace{#2}}}
+
+%matrices
+\newcommand{\matrix}[1]{\begin{matrix}#1\end{matrix}}
+\newcommand{\bmatrix}[1]{\begin{bmatrix}#1\end{bmatrix}}
+\newcommand{\vmatrix}[1]{\begin{vmatrix}#1\end{vmatrix}}
